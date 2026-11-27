@@ -10,7 +10,6 @@ body {
     font-family: "Montserrat", sans-serif;
 }
 
-/* Header */
 
 header {
     background-color: #be7027;
@@ -23,7 +22,6 @@ header h1 {
     margin-bottom: 1rem;
 }
 
-/* Navigation */
 
 nav {
     display: flex;
@@ -43,7 +41,6 @@ nav a:hover {
     text-decoration: underline;
 }
 
-/* Main */
 
 main {
     color: #333333;
@@ -57,7 +54,6 @@ main h2 {
     margin-bottom: 1.5rem;
 }
 
-/* Temple cards */
 
 .temple-container {
     display: grid;
@@ -90,7 +86,6 @@ main h2 {
     margin-top: 1rem;
 }
 
-/* Footer */
 
 footer {
     background-color: #be7027;

@@ -73,56 +73,45 @@ const temples = [
     }
 ];
 
-// Select the temple container
+
 const templeContainer = document.querySelector("#temple-container");
 
-// Function to display temples
 function displayTemples(templeList) {
 
-    // Clear previous temples
     templeContainer.innerHTML = "";
 
-    // Loop through the array
+   
     templeList.forEach((temple) => {
 
-        // Create a temple card
         const card = document.createElement("section");
 
-        // Create the temple name
         const name = document.createElement("h3");
         name.textContent = temple.templeName;
 
-        // Create location
         const location = document.createElement("p");
         location.textContent = `Location: ${temple.location}`;
 
-        // Create dedication date
         const dedicated = document.createElement("p");
         dedicated.textContent = `Dedicated: ${temple.dedicated}`;
 
-        // Create temple area
         const area = document.createElement("p");
         area.textContent = `Area: ${temple.area.toLocaleString()} sq ft`;
 
-        // Create temple image
         const image = document.createElement("img");
         image.src = temple.imageUrl;
         image.alt = temple.templeName;
         image.loading = "lazy";
 
-        // Add elements to the card
         card.appendChild(name);
         card.appendChild(location);
         card.appendChild(dedicated);
         card.appendChild(area);
         card.appendChild(image);
 
-        // Add card to the page
         templeContainer.appendChild(card);
     });
 }
 
-// Filter functions
 function filterTemples(filter) {
 
     let filteredTemples = temples;
@@ -154,7 +143,6 @@ function filterTemples(filter) {
     displayTemples(filteredTemples);
 }
 
-// Navigation menu events
 document.querySelectorAll("nav a").forEach((link) => {
 
     link.addEventListener("click", (event) => {
@@ -167,13 +155,10 @@ document.querySelectorAll("nav a").forEach((link) => {
     });
 });
 
-// Display all temples when page loads
 displayTemples(temples);
 
-// Footer current year
 document.querySelector("#currentyear").textContent =
     new Date().getFullYear();
 
-// Footer last modified
 document.querySelector("#lastModified").textContent =
     `Last Modification: ${document.lastModified}`;
