@@ -200,7 +200,6 @@ textarea:focus {
     background-color: #805C3C;
 }
 
-
 footer {
     margin-top: 2rem;
     padding: 1.5rem;
@@ -213,7 +212,6 @@ footer {
 footer p {
     margin: 0.4rem;
 }
-
 
 @media screen and (max-width: 480px) {
     header h1 {
