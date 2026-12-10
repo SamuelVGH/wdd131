@@ -7,7 +7,7 @@ const photographs = [
         title: "Quiet Reflection",
         category: "candid",
         categoryLabel: "Candid Portraits",
-        image: "images/DSC04383.jpg",
+        image: "images/DSC04383.JPG",
         description: "Candid portrait of a man smiling warmly while holding a blue book."
     },
     {
@@ -15,7 +15,7 @@ const photographs = [
         title: "Open Arms",
         category: "candid",
         categoryLabel: "Candid Portraits",
-        image: "images/friendly.jpg",
+        image: "images/friendly.JPG",
         description: "A welcoming man standing on a tree-lined walkway with arms outstretched."
     },
     {
@@ -23,7 +23,7 @@ const photographs = [
         title: "Unaware",
         category: "candid",
         categoryLabel: "Candid Portraits",
-        image: "images/DSC00373.jpg",
+        image: "images/DSC00373.JPG",
         description: "Close-up candid portrait of a young man in a white shirt looking thoughtfully."
     },
     {
@@ -31,7 +31,7 @@ const photographs = [
         title: "Between Moments",
         category: "candid",
         categoryLabel: "Candid Portraits",
-        image: "images/DSC09987.jpg",
+        image: "images/DSC09987.JPG",
         description: "Young man absorbed in thought outdoors under dappled sunlight."
     },
     {
@@ -39,7 +39,7 @@ const photographs = [
         title: "Steady Gaze",
         category: "candid",
         categoryLabel: "Candid Portraits",
-        image: "images/DSC01425.jpg",
+        image: "images/DSC01425.JPG",
         description: "Candid street portrait of a young man standing in an open plaza."
     },
     {
@@ -47,7 +47,7 @@ const photographs = [
         title: "Afternoon Pause",
         category: "candid",
         categoryLabel: "Candid Portraits",
-        image: "images/DSC00339.jpg",
+        image: "images/DSC00339.JPG",
         description: "Candid portrait of a young man speaking outdoors near red brick steps."
     },
 
@@ -57,7 +57,7 @@ const photographs = [
         title: "Tending the Garden",
         category: "everyday",
         categoryLabel: "Everyday & Labor",
-        image: "images/garderner.jpg",
+        image: "images/garderner.JPG",
         description: "Gardener caring for vibrant flower beds in a public park."
     },
     {
@@ -65,7 +65,7 @@ const photographs = [
         title: "High Branches",
         category: "everyday",
         categoryLabel: "Everyday & Labor",
-        image: "images/cutting tree.jpg",
+        image: "images/cutting tree.JPG",
         description: "Worker pruning branches surrounded by green foliage."
     },
     {
@@ -73,7 +73,7 @@ const photographs = [
         title: "Morning Grounds",
         category: "everyday",
         categoryLabel: "Everyday & Labor",
-        image: "images/DSC00103.jpg",
+        image: "images/DSC00103.JPG",
         description: "Groundskeeper working quietly along a shaded walkway."
     },
     {
@@ -81,7 +81,7 @@ const photographs = [
         title: "City Transit",
         category: "everyday",
         categoryLabel: "Everyday & Labor",
-        image: "images/DSC00355.jpg",
+        image: "images/DSC00355.JPG",
         description: "Worker walking across an urban street during daily routines."
     },
     {
@@ -89,7 +89,7 @@ const photographs = [
         title: "On the Move",
         category: "everyday",
         categoryLabel: "Everyday & Labor",
-        image: "images/working.jpg",
+        image: "images/working.JPG",
         description: "Candid view of a worker carrying equipment past sunlit greenery."
     },
     {
@@ -97,7 +97,7 @@ const photographs = [
         title: "Stillness on the Ledge",
         category: "everyday",
         categoryLabel: "Everyday & Labor",
-        image: "images/pigeon.jpg",
+        image: "images/pigeon.JPG",
         description: "A solitary pigeon resting quietly on a stone ledge."
     },
 
@@ -107,7 +107,7 @@ const photographs = [
         title: "Conversations on the Bench",
         category: "community",
         categoryLabel: "Community",
-        image: "images/DSC01101.jpg",
+        image: "images/DSC01101.JPG",
         description: "Two companions deep in conversation on a park bench."
     },
     {
@@ -115,7 +115,7 @@ const photographs = [
         title: "Milestone in White",
         category: "community",
         categoryLabel: "Community",
-        image: "images/DSC09974.jpg",
+        image: "images/DSC09974.JPG",
         description: "Family and companions gathered in a doorway celebrating a special occasion."
     },
     {
@@ -123,7 +123,7 @@ const photographs = [
         title: "Shared Table",
         category: "community",
         categoryLabel: "Community",
-        image: "images/DSC00018.jpg",
+        image: "images/DSC00018.JPG",
         description: "Candid moment around a table filled with food and conversation."
     },
     {
@@ -131,7 +131,7 @@ const photographs = [
         title: "Animated Exchange",
         category: "community",
         categoryLabel: "Community",
-        image: "images/DSC00022.jpg",
+        image: "images/DSC00022.JPG",
         description: "Two people talking expressively indoors during a gathering."
     },
     {
@@ -139,7 +139,7 @@ const photographs = [
         title: "Living Room Stories",
         category: "community",
         categoryLabel: "Community",
-        image: "images/DSC00109.jpg",
+        image: "images/DSC00109.JPG",
         description: "Small group seated together sharing a warm conversation."
     },
     {
@@ -147,7 +147,7 @@ const photographs = [
         title: "Notes Together",
         category: "community",
         categoryLabel: "Community",
-        image: "images/DSC00146.jpg",
+        image: "images/DSC00146.JPG",
         description: "Two young men reading and discussing notes side by side."
     },
     {
@@ -155,7 +155,7 @@ const photographs = [
         title: "Under the Hat",
         category: "community",
         categoryLabel: "Community",
-        image: "images/DSC00300.jpg",
+        image: "images/DSC00300.JPG",
         description: "Lighthearted outdoor conversation with a wide-brimmed hat."
     },
     {
@@ -163,7 +163,7 @@ const photographs = [
         title: "Walking in Step",
         category: "community",
         categoryLabel: "Community",
-        image: "images/DSC01411.jpg",
+        image: "images/DSC01411.JPG",
         description: "Group of friends walking together through a busy courtyard."
     },
     {
@@ -171,7 +171,7 @@ const photographs = [
         title: "Street Crossing",
         category: "community",
         categoryLabel: "Community",
-        image: "images/DSC04266.jpg",
+        image: "images/DSC04266.JPG",
         description: "Candid street scene capturing passersby in conversation."
     },
     {
@@ -179,7 +179,7 @@ const photographs = [
         title: "Doorway Greeting",
         category: "community",
         categoryLabel: "Community",
-        image: "images/DSC05064.jpg",
+        image: "images/DSC05064.JPG",
         description: "Three companions talking together in a bright doorway."
     },
     {
@@ -187,7 +187,7 @@ const photographs = [
         title: "Garden Bench",
         category: "community",
         categoryLabel: "Community",
-        image: "images/DSC09972.jpg",
+        image: "images/DSC09972.JPG",
         description: "Quiet moment shared on a bench surrounded by trees."
     }
 ];
