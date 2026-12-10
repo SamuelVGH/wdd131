@@ -7,7 +7,7 @@ const photographs = [
         title: "Quiet Reflection",
         category: "candid",
         categoryLabel: "Candid Portraits",
-        image: "images/DSC04383.JPG",
+        image: "images/DSC04383.jpg",
         description: "Candid portrait of a man smiling warmly while holding a blue book."
     },
     {
@@ -89,7 +89,7 @@ const photographs = [
         title: "On the Move",
         category: "everyday",
         categoryLabel: "Everyday & Labor",
-        image: "images/working.JPG",
+        image: "images/working.jpg",
         description: "Candid view of a worker carrying equipment past sunlit greenery."
     },
     {
@@ -171,7 +171,7 @@ const photographs = [
         title: "Street Crossing",
         category: "community",
         categoryLabel: "Community",
-        image: "images/DSC04266.JPG",
+        image: "images/DSC04266.jpg",
         description: "Candid street scene capturing passersby in conversation."
     },
     {
