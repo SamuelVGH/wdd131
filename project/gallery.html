@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Explore candid portraits, everyday labor, and community moments in the Lens Explorer gallery.">
+    <meta name="author" content="Samuel Garcia">
+    <title>Gallery | Lens Explorer</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/project.css">
+    <script src="scripts/main.js" defer></script>
+    <script src="scripts/gallery.js" defer></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <a href="index.html" class="logo">◉ Lens Explorer</a>
+
+        <button class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false">
+            ☰
+        </button>
+
+        <nav class="navigation" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="gallery.html" class="active">Gallery</a>
+            <a href="contact.html">About & Contact</a>
+        </nav>
+    </header>
+
+    <main class="page-main">
+        <section class="page-heading">
+            <p class="eyebrow">A DOCUMENTARY ARCHIVE</p>
+            <h1>The Gallery</h1>
+            <p>
+                Unposed encounters, everyday work, and quiet moments
+                captured across streets and communities.
+            </p>
+        </section>
+
+        <section class="gallery-section">
+            <div class="gallery-controls">
+                <div class="filter-buttons" aria-label="Filter photographs">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="candid">Candid Portraits</button>
+                    <button class="filter-btn" data-filter="everyday">Everyday & Labor</button>
+                    <button class="filter-btn" data-filter="community">Community</button>
+                    <button class="filter-btn" data-filter="favorites">Favorites</button>
+                </div>
+
+                <p class="favorite-counter">
+                    Favorites: <span id="favorite-count">0</span>
+                </p>
+            </div>
+
+            <div id="gallery-grid" class="gallery-grid">
+                <p>Loading photographs...</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>© <span id="current-year"></span> Lens Explorer | Samuel Garcia</p>
+        <div class="footer-links">
+            <a href="siteplan.html">Website Plan</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn about the photographer behind Lens Explorer and get in touch.">
+    <meta name="author" content="Samuel Garcia">
+    <title>About & Contact | Lens Explorer</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/project.css">
+    <script src="scripts/main.js" defer></script>
+    <script src="scripts/contact.js" defer></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <a href="index.html" class="logo">◉ Lens Explorer</a>
+
+        <button class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false">
+            ☰
+        </button>
+
+        <nav class="navigation" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html" class="active">About & Contact</a>
+        </nav>
+    </header>
+
+    <main class="page-main">
+        <section class="page-heading">
+            <p class="eyebrow">THE PERSON BEHIND THE CAMERA</p>
+            <h1>About & Contact</h1>
+            <p>Every photographer has a story. This is mine.</p>
+        </section>
+
+        <section class="about-section">
+            <div class="about-image">
+                <img src="images/DSC00373.jpg"
+                    alt="Candid portrait of a young man looking thoughtfully in natural light" loading="lazy">
+            </div>
+
+            <div class="about-text">
+                <p class="eyebrow">MY PHOTOGRAPHIC APPROACH</p>
+                <h2>Capturing life as it unfolds.</h2>
+                <p>
+                    Welcome to Lens Explorer, a personal documentary archive
+                    focused on unposed moments and quiet observation.
+                </p>
+                <p>
+                    I prefer to photograph without people noticing or
+                    changing their posture for the lens—letting genuine
+                    expressions, daily work, and real interactions speak for themselves.
+                </p>
+                <p>
+                    From candid portraits and street routines to shared
+                    community moments, this portfolio brings together stories
+                    that are easy to miss in everyday motion.
+                </p>
+            </div>
+        </section>
+
+        <section class="contact-section">
+            <div class="contact-intro">
+                <p class="eyebrow">LET'S CONNECT</p>
+                <h2>Have a project in mind?</h2>
+                <p>
+                    Feel free to send a message. I would love to hear
+                    about your ideas, questions, or documentary and photography projects.
+                </p>
+            </div>
+
+            <form id="contact-form" class="contact-form">
+                <div class="form-group">
+                    <label for="name">Full name</label>
+                    <input type="text" id="name" name="name" autocomplete="name" minlength="2" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email address</label>
+                    <input type="email" id="email" name="email" autocomplete="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <select id="subject" name="subject" required>
+                        <option value="">Select a subject</option>
+                        <option value="Photography project">Photography project</option>
+                        <option value="General question">General question</option>
+                        <option value="Collaboration">Collaboration</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Your message</label>
+                    <textarea id="message" name="message" rows="6" minlength="10" required></textarea>
+                </div>
+
+                <button type="submit" class="button">Send message</button>
+
+                <p id="form-feedback" class="form-feedback" role="status" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>© <span id="current-year"></span> Lens Explorer | Samuel Garcia</p>
+        <div class="footer-links">
+            <a href="siteplan.html">Website Plan</a>
+            <a href="index.html">Home</a>
+        </div>
+    </footer>
+</body>
+
+</html>

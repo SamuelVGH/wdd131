@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Lens Explorer is a personal documentary photography portfolio by Samuel Garcia capturing candid portraits, everyday work, and authentic human moments.">
+    <meta name="author" content="Samuel Garcia">
+    <title>Lens Explorer | Documentary Photography Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/project.css">
+    <script src="scripts/main.js" defer></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <a href="index.html" class="logo">◉ Lens Explorer</a>
+
+        <button class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false">
+            ☰
+        </button>
+
+        <nav class="navigation" aria-label="Main navigation">
+            <a href="index.html" class="active">Home</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">About & Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <p class="eyebrow">DOCUMENTARY & CANDID PHOTOGRAPHY</p>
+                <h1>Unscripted moments, captured quietly.</h1>
+                <p>
+                    Real stories happen when nobody is posing for the camera. Explore candid portraits,
+                    daily labor, and genuine human connections observed from a quiet distance.
+                </p>
+                <a href="gallery.html" class="button">Explore the gallery</a>
+            </div>
+
+            <div class="hero-image">
+                <img src="images/DSC01101.jpg" alt="Two young men talking candidly on a park bench"
+                    fetchpriority="high">
+            </div>
+        </section>
+
+        <section class="collections section-container">
+            <div class="section-heading">
+                <p class="eyebrow">EXPLORE MY WORK</p>
+                <h2>Featured Collections</h2>
+                <p>Three perspectives on everyday life, countless unposed stories.</p>
+            </div>
+
+            <div class="collection-grid">
+                <a href="gallery.html?category=candid" class="collection-card">
+                    <img src="images/DSC04383.jpg" alt="Candid portrait of a man smiling while holding a blue book"
+                        loading="lazy">
+                    <div class="collection-info">
+                        <h3>Candid Portraits</h3>
+                        <p>Genuine expressions and quiet moments caught unnoticed.</p>
+                    </div>
+                </a>
+
+                <a href="gallery.html?category=everyday" class="collection-card">
+                    <img src="images/garderner.JPG" alt="Gardener tending colorful flowers outdoors" loading="lazy">
+                    <div class="collection-info">
+                        <h3>Everyday and Labor</h3>
+                        <p>Dignity in daily work, street scenes, and city rhythms.</p>
+                    </div>
+                </a>
+
+                <a href="gallery.html?category=community" class="collection-card">
+                    <img src="images/DSC09974.jpg" alt="Group gathered together inside a sunlit doorway" loading="lazy">
+                    <div class="collection-info">
+                        <h3>Community and Moments</h3>
+                        <p>Shared milestones, fellowship, and human connection.</p>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <section class="about-preview">
+            <div class="about-preview-image">
+                <img src="images/friendly.jpg" alt="Man standing outdoors with open arms and a warm smile"
+                    loading="lazy">
+            </div>
+
+            <div class="about-preview-content">
+                <p class="eyebrow">BEHIND THE LENS</p>
+                <h2>Observing life without interrupting it.</h2>
+                <p>
+                    My approach to photography is rooted in patience and discretion. Instead of staging
+                    scenes, I look for honest gestures, quiet conversations, and the beauty of ordinary days.
+                </p>
+                <a href="contact.html" class="text-link">Discover my story →</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>© <span id="current-year"></span> Lens Explorer | Samuel Garcia</p>
+        <div class="footer-links">
+            <a href="siteplan.html">Website Plan</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </footer>
+</body>
+
+</html>
